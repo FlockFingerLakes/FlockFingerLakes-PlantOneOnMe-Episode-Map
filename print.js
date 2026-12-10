@@ -682,38 +682,7 @@ function renderPrintDocument() {
 }
 
 async function loadData() {
-  const [data, icons] =
-    await Promise.all([
-      fetch(
-        `data.json?v=${Date.now()}`,
-        {
-          cache: "no-store"
-        }
-      ).then(response => {
-        if (!response.ok) {
-          throw new Error(
-            "Could not load data.json."
-          );
-        }
-
-        return response.json();
-      }),
-
-      fetch(
-        `category-icons.json?v=${Date.now()}`,
-        {
-          cache: "no-store"
-        }
-      ).then(response => {
-        if (!response.ok) {
-          throw new Error(
-            "Could not load category-icons.json."
-          );
-        }
-
-        return response.json();
-      })
-    ]);
+  const [data, icons] = await window.loadEpisodeRelease();
 
   state.locations =
     (data.locations || []).filter(

@@ -538,33 +538,8 @@ function loadGoogleMaps() {
   });
 }
 
-async function loadCategoryIcons() {
-  const response = await fetch(
-    `category-icons.json?v=${Date.now()}`,
-    { cache: "no-store" }
-  );
-
-  if (!response.ok) {
-    throw new Error("Could not load category-icons.json.");
-  }
-
-  return response.json();
-}
-
 async function main() {
-  const [data, categoryIcons] = await Promise.all([
-    fetch(
-      `data.json?v=${Date.now()}`,
-      { cache: "no-store" }
-    ).then(r => {
-      if (!r.ok) {
-        throw new Error("Could not load data.json.");
-      }
-      return r.json();
-    }),
-
-    loadCategoryIcons()
-  ]);
+  const [data, categoryIcons] = await window.loadEpisodeRelease();
 
   state.locations = (data.locations || []).filter(
     x =>
