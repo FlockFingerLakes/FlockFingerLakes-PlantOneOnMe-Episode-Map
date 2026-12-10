@@ -10,7 +10,16 @@
 <body>
 <div class="map-shell">
   <header class="map-header">
-    <div class="heading"><h1>Episode Locations</h1><p id="status">Loading locations…</p><small id="release"></small></div>
+    <div class="heading">
+      <div class="heading-title">
+        <h1>Episode Locations</h1>
+        <details class="map-info">
+          <summary aria-label="Map information" title="Map information">ⓘ</summary>
+          <small id="release">Loading release…</small>
+        </details>
+      </div>
+      <p id="status">Loading locations…</p>
+    </div>
     <div class="controls">
       <div class="toggle-group" aria-label="Channels">
         <label><input id="flockToggle" type="checkbox" checked> Flock Finger Lakes</label>

@@ -466,9 +466,9 @@ function createMap(mapId, view = {}) {
       center: view.center || FINGER_LAKES,
       zoom: view.zoom ?? FINGER_LAKES.zoom,
       mapTypeId: view.mapTypeId || "roadmap",
-      fullscreenControl: true,
+      fullscreenControl: false,
       streetViewControl: false,
-      mapTypeControl: true,
+      mapTypeControl: false,
       gestureHandling: "greedy",
       clickableIcons: view.clickableIcons ?? false,
       mapId
