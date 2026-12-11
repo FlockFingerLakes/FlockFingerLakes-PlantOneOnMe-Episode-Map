@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:50:13.476999+00:00",
+  "updatedAt": "2026-12-11T00:04:36.364215+00:00",
   "sources": [
     {
       "channel": "flock",
@@ -11,9 +11,9 @@
     {
       "channel": "poom",
       "label": "Plant One On Me",
-      "recordsInView": 193,
-      "mapped": 169,
-      "skipped": 24
+      "recordsInView": 195,
+      "mapped": 170,
+      "skipped": 25
     }
   ],
   "categories": [
@@ -106,7 +106,7 @@
       ]
     }
   ],
-  "mappedLocations": 250,
+  "mappedLocations": 251,
   "locations": [
     {
       "recordId": "recjgAmRBw69T7gBr",
@@ -3869,6 +3869,38 @@
       "addressCountry": "United States or America"
     },
     {
+      "recordId": "rec3ctBEZ4ebOKuju",
+      "channel": "poom",
+      "channelLabel": "Plant One On Me",
+      "episodeName": "Ep 447. We Found a Hidden World of Staghorn Ferns in Kyoto: Vandaka Plants",
+      "youtubeLink": "https://youtu.be/Hq0WRtqGdgY",
+      "mapCategory": "Garden Center",
+      "lat": 35.02628899390269,
+      "lng": 135.73991944413757,
+      "address": "48-15 Sangencho, Kamigyo Ward, Kyoto, Kyoto, 602-8341, Japan",
+      "addressStreet": "48-15 Sangencho, Kamigyo Ward",
+      "addressTown": "Kyoto",
+      "addressState": "Kyoto",
+      "addressZip": "602-8341",
+      "addressCountry": "Japan"
+    },
+    {
+      "recordId": "recfTkg86D0TIOSyp",
+      "channel": "poom",
+      "channelLabel": "Plant One On Me",
+      "episodeName": "Ep 448. Japan's Fascination With Strange & Beautiful Plants",
+      "youtubeLink": "https://youtu.be/owY-ATAzIaw",
+      "mapCategory": "Garden Center",
+      "lat": 34.9838942994185,
+      "lng": 135.7075909702883,
+      "address": "103-1 Katsurahisakatacho, Nishikyo Ward, Kyoto, Kyoto, 615-8016, Japan",
+      "addressStreet": "103-1 Katsurahisakatacho, Nishikyo Ward",
+      "addressTown": "Kyoto",
+      "addressState": "Kyoto",
+      "addressZip": "615-8016",
+      "addressCountry": "Japan"
+    },
+    {
       "recordId": "recOZDZ3EWhwaN4OX",
       "channel": "poom",
       "channelLabel": "Plant One On Me",
@@ -4090,22 +4122,6 @@
       "addressTown": "Doylestown",
       "addressState": "PA",
       "addressZip": "18901",
-      "addressCountry": "United States"
-    },
-    {
-      "recordId": "rec4RDgIt5twdzd0I",
-      "channel": "poom",
-      "channelLabel": "Plant One On Me",
-      "episodeName": "Vlog 060 -  Terrain at BBG Event",
-      "youtubeLink": "https://youtu.be/prH8dxKF24U",
-      "mapCategory": "Garden Center",
-      "lat": 40.66946042027419,
-      "lng": -73.96235033621707,
-      "address": "990 Washington Ave, Brooklyn, NY, 11225, United States",
-      "addressStreet": "990 Washington Ave",
-      "addressTown": "Brooklyn",
-      "addressState": "NY",
-      "addressZip": "11225",
       "addressCountry": "United States"
     }
   ]
