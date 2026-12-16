@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:01:36.747597+00:00",
+  "updatedAt": "2026-12-16T18:54:45.992088+00:00",
   "sources": [
     {
       "channel": "flock",
@@ -11,8 +11,8 @@
     {
       "channel": "poom",
       "label": "Plant One On Me",
-      "recordsInView": 195,
-      "mapped": 170,
+      "recordsInView": 196,
+      "mapped": 171,
       "skipped": 25
     }
   ],
@@ -106,7 +106,7 @@
       ]
     }
   ],
-  "mappedLocations": 251,
+  "mappedLocations": 252,
   "locations": [
     {
       "recordId": "recjgAmRBw69T7gBr",
@@ -3898,6 +3898,22 @@
       "addressTown": "Kyoto",
       "addressState": "Kyoto",
       "addressZip": "615-8016",
+      "addressCountry": "Japan"
+    },
+    {
+      "recordId": "recn9h9he68Gyit52",
+      "channel": "poom",
+      "channelLabel": "Plant One On Me",
+      "episodeName": "Ep 449. Noderium: A Hidden World of Plants in Kyoto Design Showroom",
+      "youtubeLink": "https://youtu.be/rsrXHkJdHc0",
+      "mapCategory": "Garden Center",
+      "lat": 35.00291869656867,
+      "lng": 135.75944478774133,
+      "address": "620 Suiginyacho, COCON烏丸 2F, Shimogyo Ward, Kyoto, Kyoto, 600-8411, Japan",
+      "addressStreet": "620 Suiginyacho, COCON烏丸 2F, Shimogyo Ward",
+      "addressTown": "Kyoto",
+      "addressState": "Kyoto",
+      "addressZip": "600-8411",
       "addressCountry": "Japan"
     },
     {
