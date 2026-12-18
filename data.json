@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:36:20.019408+00:00",
+  "updatedAt": "2026-12-18T05:15:37.701577+00:00",
   "sources": [
     {
       "channel": "flock",
@@ -11,8 +11,8 @@
     {
       "channel": "poom",
       "label": "Plant One On Me",
-      "recordsInView": 196,
-      "mapped": 171,
+      "recordsInView": 197,
+      "mapped": 172,
       "skipped": 25
     }
   ],
@@ -106,7 +106,7 @@
       ]
     }
   ],
-  "mappedLocations": 252,
+  "mappedLocations": 253,
   "locations": [
     {
       "recordId": "recjgAmRBw69T7gBr",
@@ -3914,6 +3914,22 @@
       "addressTown": "Kyoto",
       "addressState": "Kyoto",
       "addressZip": "600-8411",
+      "addressCountry": "Japan"
+    },
+    {
+      "recordId": "recgBeOjsiWKY9UBL",
+      "channel": "poom",
+      "channelLabel": "Plant One On Me",
+      "episodeName": "Ep 450. Kyoto Botanical Gardens",
+      "youtubeLink": "https://youtu.be/aHVi_fdiyI0",
+      "mapCategory": "Garden Public",
+      "lat": 35.04833720923436,
+      "lng": 135.76116113299597,
+      "address": "Shimogamo Hangicho, Sakyo Ward, Kyoto, Kyoto, 606-0823, Japan",
+      "addressStreet": "Shimogamo Hangicho, Sakyo Ward",
+      "addressTown": "Kyoto",
+      "addressState": "Kyoto",
+      "addressZip": "606-0823",
       "addressCountry": "Japan"
     },
     {
